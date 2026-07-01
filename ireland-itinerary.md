@@ -58,6 +58,8 @@ Planning estimate for a Galway to Dublin one-way automatic rental car: budget ab
 | 1 | Kilkenny | Breaks up the return to Dublin and adds a strong medieval-history stop. |
 | 1 | Dublin Airport area | Removes stress before the return flight. |
 
+See [dublin-lodging-shortlist.md](dublin-lodging-shortlist.md) for Dublin neighborhood notes and hotel/apartment candidates.
+
 ## Mobility-Friendly Planning Notes
 
 - Take the train from Dublin to Galway before renting a car.
